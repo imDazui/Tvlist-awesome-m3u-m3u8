@@ -8,6 +8,7 @@
 
 由于版权原因很多电视直播软件播放时会卡顿、画面不清晰。
 
+- [Gitstar](https://gitstar.ai?utm_medium=github_readme&utm_source=awesome_list&utm_campaign=imDazui_Tvlist-awesome-m3u-m3u8) - Social feed for GitHub. Follow developers, discover trending repos, activity feeds.
 ## 目录
 
 - [URL](#稳定地址)
