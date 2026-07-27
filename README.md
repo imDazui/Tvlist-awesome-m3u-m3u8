@@ -442,6 +442,7 @@ IPTV频道的EPG（电子节目指南）来源。
 - [IPTV Checker](https://www.npmjs.com/package/iptv-checker) — Node.js的IPTV播放列表检查器
 - [Streamtest](https://streamtest.in/) 免费且易于使用的基于Web的流测试器实用程序。
 - [M3U Edit](https://www.gtrigonakis.com/m3u-edit) 
+- [iptv-multicast-scanner](https://github.com/stevenjoezhang/iptv-multicast-scanner) — 扫描运营商 IPTV 接入网中的组播源，自动发现 UDP 端口和节目元数据并生成 M3U 播放列表。
 
 ### 监测工具
 
