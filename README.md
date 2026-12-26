@@ -472,10 +472,11 @@ IPTV频道的EPG（电子节目指南）来源。
 
 通过成为赞助者来支持该项目。你的 Logo 将显示在此处，并带有网站的链接。 [ [成为赞助商](https://opencollective.com/tvlist-awesome-iptv-m3u-m3u8#sponsor) ]
 
-<a href="https://bazi.time.actor/" target="_blank">时者八字</a> | 
-<a href="https://tarot.time.actor/" target="_blank">时者塔罗</a> | 
-<a href="https://gua.time.actor/" target="_blank">时者问卦</a> | 
-<a href="https://qian.time.actor/" target="_blank">时者解签</a>
+<a href="https://time.actor" target="_blank">时者工具集</a> | 
+<a href="https://getmesl.com/#/register?code=xmFMd82D" target="_blank">MESL</a> | 
+<a href="https://www.asklingshu.com/invite/H3U7KR" target="_blank">灵枢</a> | 
+<a href="https://pinla.app" target="_blank">拼啦</a> | 
+<a href="https://cromma.ai/?invite=HNCRBX24" target="_blank">CrommaCode</a>
 
 <a href="https://opencollective.com/tvlist-awesome-iptv-m3u-m3u8/sponsor/0/website" target="_blank"><img src="https://opencollective.com/tvlist-awesome-iptv-m3u-m3u8/sponsor/0/avatar.svg"></a>
 
