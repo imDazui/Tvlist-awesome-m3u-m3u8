@@ -441,6 +441,7 @@ IPTV频道的EPG（电子节目指南）来源。
 - [WebGrab + Plus](http://www.webgrabplus.com/) 多站点增量XMLTV EPG采集器。
 - [IPTV Checker](https://www.npmjs.com/package/iptv-checker) — Node.js的IPTV播放列表检查器
 - [Streamtest](https://streamtest.in/) 免费且易于使用的基于Web的流测试器实用程序。
+- [Free IPTV Player](https://freeiptvplayer.net/iptv-player/) 免费的网页版 IPTV 播放器，可直接加载 M3U URL 或上传 M3U 文件，无需安装软件。
 - [M3U Edit](https://www.gtrigonakis.com/m3u-edit) 
 
 ### 监测工具
